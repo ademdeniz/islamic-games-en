@@ -26,10 +26,11 @@ TBA = 'To be announced'
 
 
 def turns(g, done):
-    """A group's parents in turn order, for ever: first the ones who haven't had a turn yet, then the whole list again
-    from the top, round after round. New families are added at the end of the list in parents.json."""
-    first = [p for p in P[g] if p not in done]   # already had their turn
-    yield from first
+    """A group's parents in turn order, for ever: first the ones with the fewest turns so far (in list order), then
+    the whole list again from the top, round after round. New families are added at the end of the list in parents.json."""
+    count = {p: done.count(p) for p in P[g]}
+    least = min(count.values(), default=0)
+    yield from [p for p in P[g] if count[p] == least]   # the rest of the current round
     while P[g]:
         yield from P[g]
     while True:
@@ -38,10 +39,10 @@ def turns(g, done):
 
 def rota():
     """Every class Sunday from "start" to the end of the school year: one parent from each group, taking turns."""
-    done = {x[g] for x in P.get('done', []) for g in ('g1', 'g2') if x.get(g)}
+    done = {g: [x[g] for x in P.get('done', []) if x.get(g)] for g in ('g1', 'g2')}
     if not P['g1'] and not P['g2']:
         return []
-    t1, t2 = turns('g1', done), turns('g2', done)
+    t1, t2 = turns('g1', done['g1']), turns('g2', done['g2'])
     return [(d, next(t1), next(t2)) for d in bp.class_days() if d >= P['start']]
 
 
