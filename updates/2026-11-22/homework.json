@@ -1,0 +1,164 @@
+{
+ "week": "2026-11-22",
+ "groups": {
+  "g1": [
+   {
+    "id": "i2-30",
+    "kind": "lesson",
+    "label": "Ilmihal 2 p.30 – Praying in congregation (jama‘ah)",
+    "keys": [
+     "lessons/ilmihal-2/30-congregation"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-2/30-congregation/"
+   },
+   {
+    "id": "i2-32",
+    "kind": "lesson",
+    "label": "Ilmihal 2 p.32 – Joining the congregation late",
+    "keys": [
+     "lessons/ilmihal-2/32-joining-late"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-2/32-joining-late/"
+   },
+   {
+    "id": "i3-50",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.50 – Belief in Allah’s decree (qadar), good and bad",
+    "keys": [
+     "lessons/ilmihal-3/50-qadar"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/50-qadar/"
+   },
+   {
+    "id": "i3-52",
+    "kind": "surah",
+    "label": "Surah Al-Humazah",
+    "keys": [
+     "games/learn-surahs-by-heart#humazah",
+     "games/sura-humezeh"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/games/learn-surahs-by-heart/#humazah"
+   },
+   {
+    "id": "i3-53",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.53 – Review",
+    "keys": [
+     "lessons/ilmihal-3/53-review"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/53-review/"
+   },
+   {
+    "id": "q-9",
+    "kind": "quran",
+    "label": "Read Along – Al-Baqarah page 9",
+    "keys": [
+     "games/citaj-kuran#page-9"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/games/citaj-kuran#page-9"
+   },
+   {
+    "id": "sl1-1",
+    "kind": "lesson",
+    "label": "Salah – How many rak‘ahs? The five prayers in full",
+    "keys": [
+     "lessons/salah/09-rakahs"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/salah/09-rakahs/"
+   },
+   {
+    "id": "sufara",
+    "kind": "sufara",
+    "label": "Sufara – Ta ت",
+    "keys": [
+     "sufara/07-ta"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/sufara/07-ta/"
+   },
+   {
+    "id": "games",
+    "kind": "game",
+    "label": "Games – any of this week’s games",
+    "keys": [
+     "games/kviz-imanski-sarti",
+     "games/learn-surahs-by-heart",
+     "games/5-dnevnih-namaza",
+     "games/akademija-namaza",
+     "games/citaj-kuran",
+     "games/escape-room-b1-sifra",
+     "games/mektebski-akvarij",
+     "games/mektebski-covjece-ne-ljuti-se"
+    ],
+    "min": 10,
+    "url": "https://ademdeniz.github.io/islamic-games-en/updates/2026-11-22/"
+   }
+  ],
+  "g2": [
+   {
+    "id": "i1-24",
+    "kind": "lesson",
+    "label": "Ilmihal 1 p.24 – Allah (SWT)",
+    "keys": [
+     "lessons/ilmihal-1/24-allah"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-1/24-allah/"
+   },
+   {
+    "id": "i1-25",
+    "kind": "lesson",
+    "label": "Ilmihal 1 p.25 – The Almighty Creator",
+    "keys": [
+     "lessons/ilmihal-1/25-almighty-creator"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-1/25-almighty-creator/"
+   },
+   {
+    "id": "i1-26",
+    "kind": "lesson",
+    "label": "Ilmihal 1 p.26 – Muhammad (SAW) is our Prophet",
+    "keys": [
+     "lessons/ilmihal-1/26-muhammad"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-1/26-muhammad/"
+   },
+   {
+    "id": "sufara",
+    "kind": "sufara",
+    "label": "Sufara – Ta ت",
+    "keys": [
+     "sufara/07-ta"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/sufara/07-ta/"
+   },
+   {
+    "id": "games",
+    "kind": "game",
+    "label": "Games – any of this week’s games",
+    "keys": [
+     "games/kviz-imanski-sarti",
+     "games/learn-surahs-by-heart",
+     "games/mektebski-detektiv",
+     "games/memori-kviz-sifati",
+     "games/mektebski-detektiv-igra",
+     "games/sifati-trazenje-rijeci",
+     "games/pogodi-sliku",
+     "games/mektebski-turnir"
+    ],
+    "min": 10,
+    "url": "https://ademdeniz.github.io/islamic-games-en/updates/2026-11-22/"
+   }
+  ]
+ }
+}
