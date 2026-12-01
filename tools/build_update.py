@@ -5,6 +5,7 @@ and what is coming next. The lessons come from the class plan (tools/build_plan.
 data/updates/<date>.json:
 
   {"kids": {"g1": 9, "g2": 7},                  # null = not shown
+   "dates_from": "2026-12-01",                 # optional: hide "Dates to remember" before this day (update sent late)
    "homework": {"g1": ["..."], "g2": ["..."]},  # plain text, one line per task
    "note": ""}                                  # optional message at the top
 
@@ -220,8 +221,10 @@ def build(day):
         coming = ''.join(f'<p class=lbl>{GROUPS[g][0]}</p><ul>{"".join(item(it) for t, _ in GROUPS[g][2] for it, c in plan[nxt][t] if not c)}</ul>'
                          for g in GROUPS)
         coming = f'<section class=card><h2>Next class: {nice(nxt, False)}</h2>{coming}</section>'
-    soon = [(d, why) for d, why in sorted(bp.NO_CLASS.items()) if day < d <= (dt.date.fromisoformat(day) + dt.timedelta(weeks=8)).isoformat()]
-    soon += [(d, '🌙 ' + ev) for d, ev in sorted(bp.data['events'].items()) if day < d <= (dt.date.fromisoformat(day) + dt.timedelta(weeks=8)).isoformat()]
+    first = max(day, info.get('dates_from', day))   # optional "dates_from": leave out dates already past when the update is sent late
+    last = (dt.date.fromisoformat(day) + dt.timedelta(weeks=8)).isoformat()
+    soon = [(d, why) for d, why in sorted(bp.NO_CLASS.items()) if first < d <= last]
+    soon += [(d, '🌙 ' + ev) for d, ev in sorted(bp.data['events'].items()) if first < d <= last]
     dates = ''.join(f'<li><b>{nice(d, False)}</b> – {E(why)}</li>' for d, why in sorted(soon))
     url = f'{SITE}updates/{day}/'
     code, svg = qr(url)
