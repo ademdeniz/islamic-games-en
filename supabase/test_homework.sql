@@ -57,7 +57,7 @@ select t.check((current_setting('my.sum')::jsonb -> 'g1' -> 'tasks' ->> 'games')
 select t.check((current_setting('my.sum')::jsonb -> 'g1' -> 'extra' -> 0 ->> 'done')::int = 1, 'written task: one ticked');
 select t.check(current_setting('my.sum')::jsonb ? 'nope' = false, 'unknown group ignored');
 select t.check(current_setting('my.sum') !~ 'Emir|Sara|Hodzic|Begic', 'no names in the summary');
-select t.expect_error($$select public.homework_summary(current_date, now() - interval '30 days', now(), '{}')$$, 'summary only for one week');
+select t.expect_error($$select public.homework_summary(current_date, now() - interval '30 days', now(), '{}')$$, 'summary only for up to two weeks');
 select t.expect_error($$select count(*) from public.homework_marks$$, 'anonymous visitor reads the ticks');
 select t.expect_error($$select public.my_children_homework(current_date)$$, 'anonymous visitor asks for a parent''s homework');
 commit;

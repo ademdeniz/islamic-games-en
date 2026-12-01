@@ -82,7 +82,7 @@ create or replace function public.homework_summary(p_week date, p_from timestamp
 language plpgsql stable security definer set search_path = public as $$
 declare g text; task jsonb; out jsonb := '{}'::jsonb; tasks jsonb; extra jsonb; n int;
 begin
-  if p_from is null or p_to is null or p_to <= p_from or p_to - p_from > interval '8 days' then raise exception 'Bad week.'; end if;
+  if p_from is null or p_to is null or p_to <= p_from or p_to - p_from > interval '16 days' then raise exception 'Bad week.'; end if;
   if jsonb_typeof(p_tasks) is distinct from 'object' or (select count(*) from jsonb_object_keys(p_tasks)) > 10 then raise exception 'Bad tasks.'; end if;
   for g in select jsonb_object_keys(p_tasks) loop
     if not exists (select 1 from public.class_groups where id = g) or jsonb_array_length(p_tasks -> g) > 40 then continue; end if;
