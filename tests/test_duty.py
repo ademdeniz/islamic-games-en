@@ -19,10 +19,11 @@ def test_turns_go_round_and_start_again_from_the_top():
     r, P = build_duty.rota(), build_duty.P
     assert [d for d, _, _ in r] == [d for d in build_plan.class_days() if d >= P['start']], 'every class Sunday of the year'
     for g, i in (('g1', 1), ('g2', 2)):
-        done = {x[g] for x in P.get('done', []) if x.get(g)}
+        done = [x[g] for x in P.get('done', []) if x.get(g)]
         names = [x[i] for x in r]
-        first = [p for p in P[g] if p not in done]
-        assert names[:len(first)] == first, 'first everyone who has not had a turn, in order'
+        least = min(done.count(p) for p in P[g])
+        first = [p for p in P[g] if done.count(p) == least]
+        assert names[:len(first)] == first, 'first everyone with the fewest turns so far, in order'
         rest = names[len(first):]
         assert rest == (P[g] * len(r))[:len(rest)], 'then the whole list again from the top, round after round'
         assert build_duty.TBA not in names
@@ -60,3 +61,11 @@ def test_done_turns_are_shown_with_a_tick():
         pytest.skip('no duty done yet')
     for x in done:
         assert f'<tr data-d="{x["date"]}" class=done>' in html and (x.get('g1') or x.get('g2')) in html
+
+
+def test_second_round_continues_after_the_last_turn(monkeypatch):
+    """Once everyone has had a turn, the next round goes on from where the last one stopped – not back to the top."""
+    monkeypatch.setitem(build_duty.P, 'g2', ['A', 'B', 'C'])
+    monkeypatch.setitem(build_duty.P, 'done', [{'date': '2026-10-04', 'g2': 'A'}, {'date': '2026-10-11', 'g2': 'B'},
+                                               {'date': '2026-10-18', 'g2': 'C'}, {'date': '2026-10-25', 'g2': 'A'}])
+    assert [x[2] for x in build_duty.rota()[:4]] == ['B', 'C', 'A', 'B']

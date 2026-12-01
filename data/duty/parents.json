@@ -1,6 +1,6 @@
 {
   "_note": "Parents on the Sunday pizza & stay rota, in turn order. First name + last initial only (the page is public); a family without a parent's name yet is listed by family name. Each group goes down its list and starts again from the top; new families go at the end of the list.",
-  "start": "2026-11-22",
+  "start": "2026-12-06",
   "pizzas": {
     "total": "5–6",
     "each": 3
@@ -59,6 +59,11 @@
       "date": "2026-11-15",
       "g1": "Abdulah C.",
       "g2": "Hoxha family"
+    },
+    {
+      "date": "2026-11-22",
+      "g1": "Nurija C.",
+      "g2": "Nizama M."
     }
   ]
 }
