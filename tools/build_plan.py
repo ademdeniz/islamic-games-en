@@ -119,6 +119,37 @@ LABEL = {'ilmihal': lambda t: f"Ilmihal {t['book']}", 'quran': lambda t: 'Qur’
          'salah': lambda t: 'Salah' + {'starter': ' – first steps', 'review': ' – review'}[t['list']]}
 
 
+def lesson_title(url):
+    """Title of a built Salah – Step by Step lesson from its url (lessons/salah/<id>/)."""
+    lid = url.rstrip('/').split('/')[-1]
+    return json.load(open(os.path.join(ROOT, 'data', 'lessons', 'salah', lid + '.json'), encoding='utf-8'))['title']
+
+
+def jump_info(t):
+    """A track's jump: from `date` it goes on from the item titled `to`; that day also reviews the `review` lessons."""
+    j, items = t['jump'], track_items(t)
+    at = next(i for i, x in enumerate(items) if x['title'] == j['to'])
+    review = [{'k': f"{t['id']}-r-{u.rstrip('/').split('/')[-1]}", 'kind': items[0]['kind'], 'title': 'Review: ' + lesson_title(u),
+               'hint': 'review', 'url': SITE + u, 'topics': []} for u in j.get('review', [])]
+    return {'date': j['date'], 'at': at, 'review': review}
+
+
+def spread(items, days, plan, t):
+    """Spread items over days: several a day when there are more items than days, else one item over several days."""
+    n, m = len(items), len(days)
+    if not m:
+        return
+    if n >= m:
+        for w, d in enumerate(days):
+            plan[d][t] = [(it, False) for it in items[w * n // m:(w + 1) * n // m]]
+    else:
+        prev = -1
+        for w, d in enumerate(days):
+            i = w * n // m
+            plan[d][t] = [(items[i], i == prev)]
+            prev = i
+
+
 def track_items(t):
     return {'ilmihal': lambda: lesson_items(t['book']), 'sufara': lambda: sufara_items(t.get('key_prefix', '')),
             'quran': lambda: quran_items(len(SUNDAYS), t.get('first_page', 2)), 'tajwid': tajwid_items,
@@ -146,6 +177,7 @@ data = {
     'solo': SOLO,   # practice at home: one play-alone game a week (by the group's first book)
     'groups': [{'id': g['id'], 'name': g['name'], 'about': g['about'], 'tracks': g['tracks'], 'books': g['books']} for g in GROUPS],
     'tracks': {t['id']: track_items(t) for g in PLAN['groups'] for t in g['tracks']},
+    'jumps': {t['id']: jump_info(t) for g in PLAN['groups'] for t in g['tracks'] if t.get('jump')},
 }
 
 
@@ -160,7 +192,7 @@ def schedule(no_class=None):
     for d in cls:
         plan[d] = {}
     for t, items in data['tracks'].items():
-        n, st = len(items), data['starts'].get(t)
+        st = data['starts'].get(t)
         days = [d for d in cls if not st or d >= st]
         for d in cls:
             plan[d][t] = []
@@ -168,16 +200,13 @@ def schedule(no_class=None):
             for w, d in enumerate(days):
                 plan[d][t] = [(items[w], False)]
             continue
-        m = len(days)
-        if n >= m:
-            for w, d in enumerate(days):
-                plan[d][t] = [(it, False) for it in items[w * n // m:(w + 1) * n // m]]
-        else:
-            prev = -1
-            for w, d in enumerate(days):
-                i = w * n // m
-                plan[d][t] = [(items[i], i == prev)]
-                prev = i
+        spread(items, days, plan, t)
+        j = data['jumps'].get(t)
+        if j:   # from the jump day: go on from that item (earlier weeks stay as they were), and review on that day
+            after = [d for d in days if d >= j['date']]
+            spread(items[j['at']:], after, plan, t)
+            if after and after[0] == j['date']:
+                plan[j['date']][t] = [(r, False) for r in j['review']] + plan[j['date']][t]
     return plan
 
 

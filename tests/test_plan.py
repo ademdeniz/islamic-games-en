@@ -89,6 +89,12 @@ def test_every_lesson_is_planned_once_and_in_order(page):
         want = [it['k'] for it in items]
         if t == 'qr':
             want = want[:len(plan)]            # one mushaf page per class
+        j = D.get('jumps', {}).get(t)
+        if j:   # earlier weeks in order, then the review lessons and the rest from the jump item on
+            before = [x['it']['k'] for d in D['sundays'] if d in plan and d < j['date'] for x in plan[d].get(t, []) if not x.get('cont')]
+            assert before == want[:len(before)], t
+            want = before + [r['k'] for r in j['review']] + want[j['at']:]
+            assert [x['it']['k'] for x in plan[j['date']][t]][:len(j['review'])] == [r['k'] for r in j['review']], t
         assert seen == want, t
 
 
