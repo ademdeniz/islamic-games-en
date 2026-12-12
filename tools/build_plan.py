@@ -126,12 +126,18 @@ def lesson_title(url):
 
 
 def jump_info(t):
-    """A track's jump: from `date` it goes on from the item titled `to`; that day also reviews the `review` lessons."""
+    """A track's jump: from `date` it goes on from the item titled `to`; that day also reviews `review` (lesson urls or item titles)."""
     j, items = t['jump'], track_items(t)
     at = next(i for i, x in enumerate(items) if x['title'] == j['to'])
-    review = [{'k': f"{t['id']}-r-{u.rstrip('/').split('/')[-1]}", 'kind': items[0]['kind'], 'title': 'Review: ' + lesson_title(u),
-               'hint': 'review', 'url': SITE + u, 'topics': []} for u in j.get('review', [])]
-    return {'date': j['date'], 'at': at, 'review': review}
+    by_title = {x['title']: x for x in items}
+
+    def rev(r):   # a lesson url, or the title of an item in the track's list (a game)
+        if r in by_title:
+            x = by_title[r]
+            return {**x, 'k': f"{t['id']}-r-{x['url'].rstrip('/').split('/')[-1]}", 'title': 'Review: ' + x['title'], 'hint': 'review · ' + x['hint']}
+        return {'k': f"{t['id']}-r-{r.rstrip('/').split('/')[-1]}", 'kind': items[0]['kind'], 'title': 'Review: ' + lesson_title(r),
+                'hint': 'review', 'url': SITE + r, 'topics': []}
+    return {'date': j['date'], 'at': at, 'review': [rev(r) for r in j.get('review', [])]}
 
 
 def spread(items, days, plan, t):
