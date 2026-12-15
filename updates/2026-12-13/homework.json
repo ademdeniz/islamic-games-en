@@ -1,0 +1,193 @@
+{
+ "week": "2026-12-13",
+ "groups": {
+  "g1": [
+   {
+    "id": "i2-38",
+    "kind": "lesson",
+    "label": "Ilmihal 2 p.38 – Fifth pillar of Islam – Hajj",
+    "keys": [
+     "lessons/ilmihal-2/38-hajj"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-2/38-hajj/"
+   },
+   {
+    "id": "i2-40",
+    "kind": "lesson",
+    "label": "Ilmihal 2 p.40 – Review",
+    "keys": [
+     "lessons/ilmihal-2/40-review"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-2/40-review/"
+   },
+   {
+    "id": "i2-43",
+    "kind": "lesson",
+    "label": "Ilmihal 2 p.43 – A Muslim is tidy",
+    "keys": [
+     "lessons/ilmihal-2/43-tidiness"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-2/43-tidiness/"
+   },
+   {
+    "id": "i3-61",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.61 – The wajib parts of Salah",
+    "keys": [
+     "lessons/ilmihal-3/61-wajib-of-salah"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/61-wajib-of-salah/"
+   },
+   {
+    "id": "i3-63",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.63 – The sunnah acts of Salah",
+    "keys": [
+     "lessons/ilmihal-3/63-sunnah-of-salah"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/63-sunnah-of-salah/"
+   },
+   {
+    "id": "i3-64",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.64 – What is disliked (makruh) in Salah",
+    "keys": [
+     "lessons/ilmihal-3/64-makruh-in-salah"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/64-makruh-in-salah/"
+   },
+   {
+    "id": "q-11",
+    "kind": "quran",
+    "label": "Read Along – Al-Baqarah page 11",
+    "keys": [
+     "games/citaj-kuran#page-11"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/games/citaj-kuran#page-11"
+   },
+   {
+    "id": "sufara",
+    "kind": "sufara",
+    "label": "Sufara – Tashdid (Shadda)",
+    "keys": [
+     "sufara/rule-tashdid"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/sufara/rule-tashdid/"
+   },
+   {
+    "id": "games",
+    "kind": "game",
+    "label": "Games – any of this week’s games",
+    "keys": [
+     "games/kviz-imanski-sarti",
+     "games/learn-surahs-by-heart",
+     "games/akademija-namaza",
+     "games/kviz-namaz",
+     "games/5-dnevnih-namaza",
+     "games/akademija-namaza-igre",
+     "games/pogodi-sliku",
+     "games/mektebski-milioner"
+    ],
+    "min": 10,
+    "url": "https://ademdeniz.github.io/islamic-games-en/updates/2026-12-13/"
+   }
+  ],
+  "g2": [
+   {
+    "id": "i1-29",
+    "kind": "lesson",
+    "label": "Ilmihal 1 p.29 – Review",
+    "keys": [
+     "lessons/ilmihal-1/29-review"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-1/29-review/"
+   },
+   {
+    "id": "i1-30",
+    "kind": "lesson",
+    "label": "Ilmihal 1 p.30 – The conditions of the religion (din)",
+    "keys": [
+     "lessons/ilmihal-1/30-conditions-of-din"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-1/30-conditions-of-din/"
+   },
+   {
+    "id": "sl2-r-02-five-prayers",
+    "kind": "lesson",
+    "label": "Salah – Review: The five daily prayers and their times",
+    "keys": [
+     "lessons/salah/02-five-prayers"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/salah/02-five-prayers/"
+   },
+   {
+    "id": "sl2-r-03-getting-ready",
+    "kind": "lesson",
+    "label": "Salah – Review: Getting ready for Salah",
+    "keys": [
+     "lessons/salah/03-getting-ready"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/salah/03-getting-ready/"
+   },
+   {
+    "id": "sl2-r-04-wudu",
+    "kind": "lesson",
+    "label": "Salah – Review: Wudu step by step",
+    "keys": [
+     "lessons/salah/04-wudu"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/salah/04-wudu/"
+   },
+   {
+    "id": "sl2-5",
+    "kind": "lesson",
+    "label": "Salah – The positions of Salah",
+    "keys": [
+     "lessons/salah/05-positions"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/salah/05-positions/"
+   },
+   {
+    "id": "sufara",
+    "kind": "sufara",
+    "label": "Sufara – Tashdid (Shadda)",
+    "keys": [
+     "sufara/rule-tashdid"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/sufara/rule-tashdid/"
+   },
+   {
+    "id": "games",
+    "kind": "game",
+    "label": "Games – any of this week’s games",
+    "keys": [
+     "games/kviz-imanski-sarti",
+     "games/learn-surahs-by-heart",
+     "games/ilmihal-memori",
+     "games/islamski-milijunas",
+     "games/islamski-milijunas-nivo-a2",
+     "games/kviz-ilmihal-1-a3",
+     "games/dnevni-mektebski-izazov",
+     "games/mektebsko-kolo-srece"
+    ],
+    "min": 10,
+    "url": "https://ademdeniz.github.io/islamic-games-en/updates/2026-12-13/"
+   }
+  ]
+ }
+}
