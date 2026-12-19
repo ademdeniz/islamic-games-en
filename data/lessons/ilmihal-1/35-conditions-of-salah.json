@@ -49,11 +49,17 @@
       "items": [
         {
           "icon": "🙌",
-          "label": "1. Iftitah takbir – the opening takbir"
+          "label": "1. Iftitah takbir – the opening takbir",
+          "imgs": [
+            "../salah/img/takbir.svg"
+          ]
         },
         {
           "icon": "🧍",
-          "label": "2. Qiyam – standing"
+          "label": "2. Qiyam – standing",
+          "imgs": [
+            "../salah/img/qiyam.svg"
+          ]
         },
         {
           "icon": "📖",
@@ -61,15 +67,24 @@
         },
         {
           "icon": "🙇",
-          "label": "4. Ruku‘ – bowing"
+          "label": "4. Ruku‘ – bowing",
+          "imgs": [
+            "../salah/img/ruku.svg"
+          ]
         },
         {
           "icon": "🛐",
-          "label": "5. Sajdah – face to the ground"
+          "label": "5. Sajdah – face to the ground",
+          "imgs": [
+            "../salah/img/sajdah.svg"
+          ]
         },
         {
           "icon": "🧎",
-          "label": "6. Qa‘dah akhirah – the last sitting"
+          "label": "6. Qa‘dah akhirah – the last sitting",
+          "imgs": [
+            "../salah/img/qadah.svg"
+          ]
         }
       ]
     },
