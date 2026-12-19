@@ -49,7 +49,7 @@
       {"text": "☝️ Belief in Allah", "correct": true},
       {"text": "🤝 Trust in each other", "correct": true},
       {"text": "💬 Kind words", "correct": true},
-      {"text": "🙇 Children who care for and obey their parents", "correct": true},
+      {"text": "🤝 Children who care for and obey their parents", "correct": true},
       {"text": "😡 Shouting and violence", "correct": false, "why": "Violence in the family is one of the biggest dangers that can break a family apart."},
       {"text": "🙈 Ignoring family duties", "correct": false, "why": "Not fulfilling family duties harms the family."}
     ]},
