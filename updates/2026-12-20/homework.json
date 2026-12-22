@@ -1,0 +1,176 @@
+{
+ "week": "2026-12-20",
+ "groups": {
+  "g1": [
+   {
+    "id": "i2-45",
+    "kind": "lesson",
+    "label": "Ilmihal 2 p.45 – Cleanliness and personal hygiene",
+    "keys": [
+     "lessons/ilmihal-2/45-cleanliness"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-2/45-cleanliness/"
+   },
+   {
+    "id": "i2-46",
+    "kind": "lesson",
+    "label": "Ilmihal 2 p.46 – Our duty to stay healthy",
+    "keys": [
+     "lessons/ilmihal-2/46-health"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-2/46-health/"
+   },
+   {
+    "id": "i3-65",
+    "kind": "surah",
+    "label": "Surah Al-‘Asr",
+    "keys": [
+     "games/learn-surahs-by-heart#asr",
+     "games/sura-asr"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/games/learn-surahs-by-heart/#asr"
+   },
+   {
+    "id": "i3-66",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.66 – The meaning of praying in congregation",
+    "keys": [
+     "lessons/ilmihal-3/66-jamaah"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/66-jamaah/"
+   },
+   {
+    "id": "i3-68",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.68 – Kinds of Salah by importance",
+    "keys": [
+     "lessons/ilmihal-3/68-kinds-of-salah"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/68-kinds-of-salah/"
+   },
+   {
+    "id": "i3-70",
+    "kind": "lesson",
+    "label": "Ilmihal 3 p.70 – The funeral prayer (janazah)",
+    "keys": [
+     "lessons/ilmihal-3/70-janazah"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-3/70-janazah/"
+   },
+   {
+    "id": "q-12",
+    "kind": "quran",
+    "label": "Read Along – Al-Baqarah page 12",
+    "keys": [
+     "games/citaj-kuran#page-12"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/games/citaj-kuran#page-12"
+   },
+   {
+    "id": "sufara",
+    "kind": "sufara",
+    "label": "Sufara – Nun ن",
+    "keys": [
+     "sufara/09-nun"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/sufara/09-nun/"
+   },
+   {
+    "id": "games",
+    "kind": "game",
+    "label": "Games – any of this week’s games",
+    "keys": [
+     "games/kviz-imanski-sarti",
+     "games/learn-surahs-by-heart",
+     "games/5-dnevnih-namaza",
+     "games/akademija-namaza",
+     "games/citaj-kuran",
+     "games/kviz-maca-namaz",
+     "games/mektebska-akademija",
+     "games/mektebski-covjece-ne-ljuti-se"
+    ],
+    "min": 10,
+    "url": "https://ademdeniz.github.io/islamic-games-en/updates/2026-12-20/"
+   }
+  ],
+  "g2": [
+   {
+    "id": "i1-31",
+    "kind": "lesson",
+    "label": "Ilmihal 1 p.31 – The pillars of Iman",
+    "keys": [
+     "lessons/ilmihal-1/31-pillars-of-iman"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-1/31-pillars-of-iman/"
+   },
+   {
+    "id": "i1-32",
+    "kind": "surah",
+    "label": "Surah Al-Ikhlas",
+    "keys": [
+     "games/learn-surahs-by-heart#ikhlas",
+     "games/sura-ihlas",
+     "games/sura-ihlas-transkripcija"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/games/learn-surahs-by-heart/#ikhlas"
+   },
+   {
+    "id": "i1-33",
+    "kind": "lesson",
+    "label": "Ilmihal 1 p.33 – The pillars of Islam",
+    "keys": [
+     "lessons/ilmihal-1/33-pillars-of-islam"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/ilmihal-1/33-pillars-of-islam/"
+   },
+   {
+    "id": "sl2-5",
+    "kind": "lesson",
+    "label": "Salah – The positions of Salah",
+    "keys": [
+     "lessons/salah/05-positions"
+    ],
+    "min": 5,
+    "url": "https://ademdeniz.github.io/islamic-games-en/lessons/salah/05-positions/"
+   },
+   {
+    "id": "sufara",
+    "kind": "sufara",
+    "label": "Sufara – Nun ن",
+    "keys": [
+     "sufara/09-nun"
+    ],
+    "min": 15,
+    "url": "https://ademdeniz.github.io/islamic-games-en/sufara/09-nun/"
+   },
+   {
+    "id": "games",
+    "kind": "game",
+    "label": "Games – any of this week’s games",
+    "keys": [
+     "games/kviz-imanski-sarti",
+     "games/learn-surahs-by-heart",
+     "games/5-dnevnih-namaza",
+     "games/akademija-namaza",
+     "games/kviz-namaz",
+     "games/memori-imanski-sarti",
+     "games/mektebsko-putovanje",
+     "games/mektebski-turnir"
+    ],
+    "min": 10,
+    "url": "https://ademdeniz.github.io/islamic-games-en/updates/2026-12-20/"
+   }
+  ]
+ }
+}
